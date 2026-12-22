@@ -8,8 +8,8 @@ class Cox < Formula
 
   desc "Operator CLI for Coxswain: run records, traces, landing, and the live screens"
   homepage "https://ppfenning.github.io/coxswain/latest/"
-  url "https://files.pythonhosted.org/packages/1a/35/0946cf038a1d008907f72cbfcac54efd16be552768c7892e71383f2cdb7d/coxswain-2026.12.3.tar.gz"
-  sha256 "6f552bfe1c7caf3679274f2ed1afa10acdb5ac0d2a314508249d5f1e3b890204"
+  url "https://files.pythonhosted.org/packages/87/28/db7f6be4656854bd4ee0e935f5ee6c3ba0b18c71e014a99331bcb21ee805/coxswain-2026.12.5.tar.gz"
+  sha256 "f67cf15edddb86b7e2e2d358300a7f33edd235fe916b310f145d1b177f1c8273"
   license "MIT"
   head "https://github.com/ppfenning/coxswain.git", branch: "main"
 
@@ -34,8 +34,8 @@ class Cox < Formula
   on_macos do
     on_arm do
       resource "towpath" do
-        url "https://github.com/ppfenning/coxswain-dash/releases/download/v2026.12.3/towpath-v2026.12.3-aarch64-apple-darwin.tar.gz"
-        sha256 "2e6e42906fee7e447bfe174b05a5484f1b8a9abd60fb2f9500461bcffbf18fc9"
+        url "https://github.com/ppfenning/coxswain-dash/releases/download/v2026.12.5/towpath-v2026.12.5-aarch64-apple-darwin.tar.gz"
+        sha256 "44636e0e48e56d824a914c26e260b4c5413408baeea1fef8ddf8551070376ab2"
       end
     end
   end
@@ -43,8 +43,8 @@ class Cox < Formula
   on_linux do
     on_intel do
       resource "towpath" do
-        url "https://github.com/ppfenning/coxswain-dash/releases/download/v2026.12.3/towpath-v2026.12.3-x86_64-unknown-linux-gnu.tar.gz"
-        sha256 "5fff887a84aca1f87d0c19e72687093cda1cdaf5adfe8fac113cf4b55ac9b7af"
+        url "https://github.com/ppfenning/coxswain-dash/releases/download/v2026.12.5/towpath-v2026.12.5-x86_64-unknown-linux-gnu.tar.gz"
+        sha256 "8370e1c1793c9e16fcc10b3a816afb2fa27fdc1a6126c68cc7d93e5cf639fac4"
       end
     end
   end
